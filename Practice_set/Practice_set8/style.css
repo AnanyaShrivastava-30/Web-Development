@@ -1,0 +1,18 @@
+#load {
+    height: 300px;
+    width: 300px;
+    border-radius: 50%;
+    /* background-color: springgreen; */
+    border: 20px solid #FBEBDA;
+    border-left: 20px solid #F8BED7;
+    animation: rotate 2s linear 0s infinite normal
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
