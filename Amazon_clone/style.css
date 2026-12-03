@@ -169,13 +169,130 @@
 
 .shopping-section {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-evenly;
     background-color: rgb(225, 251, 252)
 }
 
 .box {
-    height: 300px;
+    height: 450px;
     width: 23%;
-    border: 1px solid black;
+    /* border: 1px solid black; */
     background-color: white;
+    margin-top: 20px;
+}
+
+.beauty-img {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgRx8U0vB4lc6ZO-kapiHQvJYE7gSmi1wNHy_35C7L4A&s");
+    background-size: cover;
+    height: 320px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.box-content {
+    margin: 1rem;
+}
+
+.box-content p {
+    color: #007185;
+}
+
+/* box2 */
+
+.clothing-img {
+    background-image: url("https://static.vecteezy.com/system/resources/thumbnails/049/099/130/small/colorful-outfits-hang-elegantly-reflecting-rich-cultural-craftsmanship-and-design-photo.jpeg");
+    background-size: cover;
+    height: 320px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+/* box3 */
+.decor-img {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA79CbRv17ABlQNlswzfZkiYr7UhxeOjfKrPmJKM5fOQ&s=10");
+    background-size: cover;
+    height: 320px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+/* box4 */
+.acc-img {
+    background-image: url("https://accessorizelondon.in/cdn/shop/articles/SS24_ACCESSORIZE_PRODUCT_SPARSE_B3_125_7e7ee7bc-e98f-4f49-914d-a5e057c88920.jpg?v=1776242235");
+    background-size: cover;
+    height: 320px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+/* box5 */
+.elec-img {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShvGV73v9IgbBwiClrktY2NIJJ3FUn3CgKf0wYsk6cDQ&s=10");
+    background-size: cover;
+    height: 320px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.care-img {
+    background-image: url("https://t3.ftcdn.net/jpg/02/72/37/20/360_F_272372012_2aOGqAOdrJaFmaqlkGCHSvlcL2wrLUDD.jpg");
+    background-size: cover;
+    height: 320px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.toy-img {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgJAdVMsxWj221zGsVzyOERdDcfRa4EeWRXMsKWez_qA&s=10");
+    background-size: cover;
+    height: 320px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.book-img {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1I8Y5sUZ5MMMgBHp8NL6Kv1w6oGCwse-KKzg5Q_DfjQ&s=10");
+    background-size: cover;
+    height: 320px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+/* ...Footer... */
+
+footer {
+    margin-top: 10px;
+}
+
+.foot-panel1 {
+    height: 50px;
+    color: white;
+    background-color: #37475a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+}
+
+.foot-panel2 {
+    height: 80px;
+    background-color: #222f3d;
+    color: white;
+}
+
+#foot1 {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+#foot1 p:hover {
+    border: 1px solid white;
+}
+#foot2 {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 20px;
+    font-weight: 700;
 }
