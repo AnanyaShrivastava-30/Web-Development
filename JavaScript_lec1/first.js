@@ -38,3 +38,4 @@ const student = {
 student["age"] = student["age"] + 1;
 console.log(student.fullName);
 console.log(student["isPass"]);
+
