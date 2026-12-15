@@ -25,3 +25,29 @@ for(idx = 0; idx < heroes.length; idx++) {
         console.log(city.toUpperCase());
     }
 }
+
+// Array methds
+// Push
+{
+let food = ["Noodles", "Chips", "Momos", "Manchurian", "chilli Potato"];
+console.log(food);
+food.push("Fried Rice");
+console.log(food);
+deletedItem = food.pop();
+console.log(food);
+console.log(deletedItem);
+console.log(food.toString());
+food.unshift("chilli Paneer");
+console.log(food);
+food.shift();
+console.log(food);
+}
+
+// concat
+{
+    let fruits = ["apple", "mango", "grapes", "banana",];
+    let vegies = ["potato", "tomato", "onion", "garlic"];
+    let combine = fruits.concat(vegies);
+    console.log(combine);
+    // console.log(`${fruits} and ${vegies}`);
+}
