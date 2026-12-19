@@ -49,5 +49,30 @@ console.log(food);
     let vegies = ["potato", "tomato", "onion", "garlic"];
     let combine = fruits.concat(vegies);
     console.log(combine);
+    console.log(fruits.slice(1,4));
     // console.log(`${fruits} and ${vegies}`);
+}
+
+// Splice
+{
+    let num = [1,2,3,4,5,6,7,8];
+    console.log(num);
+    num.splice(1,0,10,20,30);
+    console.log(num);
+    // delete arr.splice(1,2,10,20);
+    // only delete arr.splice(1,3);
+    // replace arr.splice(1,1,30);
+}
+
+// <<--PRACTICE-->
+{
+    let companies = ["Bloomberg", "Microsoft", "Uber", "Google","IBM", "Netflix"];
+    console.log(companies);
+    companies.shift();
+    console.log(companies);
+    companies.splice(1,1,"OLA");
+    console.log(companies);
+    companies.push("Amazon");
+    console.log(companies);
+
 }
