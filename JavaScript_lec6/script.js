@@ -106,3 +106,74 @@ let squ = (num) => {
 }
 
 num.forEach(squ);
+
+// << MAP >>
+let ar = [22,34,54];
+
+newAr = ar.map((val) => {
+    return val*2;
+});
+console.log(newAr);
+
+// --FILTER--
+{
+    let array = [1,2,3,4,5,6,7,8,9,10];
+
+    let evenAr = array.filter((val) => {
+        return val % 2 === 0;
+    })
+    console.log(evenAr);
+}
+
+// --REDUCE--
+{
+    let arr = [1,2,3,4];
+
+    let sum = arr.reduce((res,curr) => {
+        return res + curr;
+    })
+    console.log(sum);
+}
+
+// largest by reduce
+{
+    let array = [5,6,9,22];
+
+    let largest = array.reduce((accumulator, currentVal) => {
+        return accumulator>currentVal ? accumulator : currentVal;
+    })
+    console.log(largest);
+}
+
+// --<<Practice>>--
+{
+    let marks = [54,65,66,95,79,98,90];
+
+    let above = marks.filter((val) => {
+        return val >= 90;
+    })
+
+    console.log(above);
+}
+
+// PRACTICE QUESTION
+{
+    let n = prompt("Enter a number n :");
+
+    let array = [];
+
+    for(i=1; i<=n; i++) {
+        array[i-1] = i;
+    }
+    console.log(array);
+
+    let sum = array.reduce((res,curr) => {
+        return res + curr;
+    })
+    console.log(sum);
+
+    let mul = array.reduce((res,curr) => {
+        return res * curr;
+})
+console.log(mul);
+}
